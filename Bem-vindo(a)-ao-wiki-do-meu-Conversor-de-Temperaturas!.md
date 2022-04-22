@@ -1,5 +1,3 @@
-## Bem-vindo(a) ao wiki do meu Conversor de Temperaturas!
-
 ## Resultado Final
 
 <p>Esta é a tela final do programa, até então.
