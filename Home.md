@@ -6,3 +6,10 @@
 
 Nada preocupado com o design, mas funciona bem kkkk.
 
+Como foi a minha experiência?
+
+Foi bem mais trabalhoso do que eu esperava, montar o design das coisas, mas nada fora do comum,
+se você já mexeu com interfaces em Java, seja no Netbeans ou em outra IDE, já vai ter uma boa noção do que fazer. 
+
+
+
