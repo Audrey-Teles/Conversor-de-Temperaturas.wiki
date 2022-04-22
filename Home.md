@@ -1,4 +1,7 @@
 ## Bem-vindo(a) ao wiki do meu Conversor de Temperaturas!
+
+## Resultado Final
+
 <p>Esta é a tela final do programa, até então.
 
 ![GUI](https://user-images.githubusercontent.com/68817384/163742248-63bee7bf-c6ae-4f25-8c05-b5f96c3ddea7.png)
