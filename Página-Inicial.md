@@ -1,6 +1,6 @@
-# Bem-vindo(a) ao wiki do meu Conversor de Temperaturas!
+## Bem-vindo(a) ao wiki do meu Conversor de Temperaturas!
 
-## Resultado Final
+### Resultado Final
 
 <p>Esta é a tela final do programa, até então.
 
@@ -8,16 +8,12 @@
 
 Nada preocupado com o design, mas funciona bem kkkk.
 
-## Como foi a minha experiência?
+### Como foi a minha experiência?
 
 Foi bem mais trabalhoso do que eu esperava, montar o design das coisas, mas nada fora do comum,
 se você já mexeu com interfaces em Java, seja no Netbeans ou em outra IDE, já vai ter uma boa noção do que fazer. 
 
-## Download
-
-<p>Faça download dos arquivos compactados clicando <a href="https://github.com/Audrey-Teles/Conversor-de-Temperaturas/archive/refs/heads/master.zip">aqui</a>.    
-
-## Créditos
+### Créditos
 <ul>
     <li><a href="https://www.flaticon.com/free-icons/temperature" title="temperature icons">Temperature icons created by kerismaker - Flaticon</a></li>
 </ul>
